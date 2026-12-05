@@ -3,12 +3,21 @@
   "name": "io.github.KingMonkey1/cue",
   "title": "Cue",
   "description": "Improve prompts in five Cue modes with optional project context and Free/Pro account access.",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "websiteUrl": "https://cue-prompt.com",
   "remotes": [
     {
       "type": "streamable-http",
       "url": "https://cue-mcp-production.up.railway.app/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/KingMonkey1/cue-claude-plugin/main/.claude-plugin/assets/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
     }
   ]
 }
