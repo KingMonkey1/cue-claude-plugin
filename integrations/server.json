@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.KingMonkey1/cue",
   "title": "Cue",
-  "description": "Score and improve AI prompts with Cue Free and Pro account access.",
-  "version": "0.3.8",
+  "description": "Improve prompts using five Cue modes and optional user-authorized project context with Cue Free and Pro account access.",
+  "version": "0.4.0",
   "websiteUrl": "https://cue-prompt.com",
   "remotes": [
     {

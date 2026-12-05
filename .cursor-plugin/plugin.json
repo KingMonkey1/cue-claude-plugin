@@ -1,7 +1,7 @@
 {
   "name": "cue-prompt",
-  "version": "1.0.0",
-  "description": "Score and improve AI prompts with Cue account access, feedback and intent-preserving rewrites.",
+  "version": "2.0.0",
+  "description": "Improve prompts using five Cue modes, optional project context, Cue account access and intent-preserving rewrites.",
   "author": {
     "name": "Sean Finlay",
     "email": "support@cue-prompt.com"
