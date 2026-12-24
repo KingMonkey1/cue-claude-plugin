@@ -1,7 +1,7 @@
 {
   "name": "cue-prompt",
   "displayName": "Cue",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Improve prompts with five Cue modes and optional project context before you send them.",
   "author": {
     "name": "Sean Finlay",
@@ -9,5 +9,5 @@
   },
   "homepage": "https://cue-prompt.com",
   "privacyPolicyUrl": "https://cue-prompt.com/privacy",
-  "icon": ".claude-plugin/assets/icon.png"
+  "icon": "./.claude-plugin/assets/icon.png"
 }
