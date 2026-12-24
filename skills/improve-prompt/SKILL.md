@@ -25,4 +25,4 @@ Present the actual tool result as:
 **Improved prompt**
 <one ready-to-copy rewrite>
 
-Respond in the same language as the user's prompt unless they ask for another language. Preserve intent, names, quoted text, code and URLs. Do not invent missing facts. If essential context is missing, prefer a rewrite that asks for it before completing the user's task. Do not mechanically add personas, tables, word limits, rigid output formats or step-by-step reasoning requests. Add structure only where it genuinely helps. Do not claim guaranteed AI credit or token savings.
+Respond in the same language as the user's prompt unless they ask for another language. Preserve intent, names, quoted text, code and URLs. Do not invent missing facts. If essential context is missing, use relevant context already provided and ask only for details that are genuinely needed; otherwise make reasonable, clearly stated assumptions. Avoid routine “first ask me” wording. Do not mechanically add personas, tables, word limits, rigid output formats or step-by-step reasoning requests. Add structure only where it genuinely helps. Do not claim guaranteed AI credit or token savings.
